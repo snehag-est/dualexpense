@@ -1,0 +1,27 @@
+{
+  "node": "n8n-nodes-dualentry.dualEntryExpense",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "alias": [
+    "dual entry",
+    "dualentry",
+    "dualexpense",
+    "dualexpens",
+    "dual expense",
+    "direct expense",
+    "accounting",
+    "expense entry",
+    "bookkeeping"
+  ],
+  "categories": ["Finance", "Accounting"],
+  "subcategories": {
+    "Finance": ["Accounting"]
+  },
+  "resources": {
+    "primaryDocumentation": [
+      {
+        "url": "https://dualentry.com/docs/api"
+      }
+    ]
+  }
+}
